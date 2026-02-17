@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIQUE</title>
+    <!--enlace de css-->
+    <link rel="stylesheet" href="./estilos.css" />
+    <link rel="stylesheet" href="./responsives-estilos.css">
+    <!--fon-awesome-->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--enlace para controlar el escalado-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+    <!--MENU-->
+    <header>
+        <div class="menu">
+            <nav class="navbar">
+                <div class="logo"><a href="#"></a></div>
+                <ul class="navbar-links">
+                    <li class="nav-item nav-ul-li-menu"><a href="#home"
+                            class="nav-link nav-ul-li-a-menu active">Home</a> </li>
+                    <li class="nav-item nav-ul-li-menu"><a href="#about" class="nav-link nav-ul-li-a-menu">About us</a>
+                    </li>
+                    <li class="nav-item nav-ul-li-menu"><a href="#service"
+                            class=" nav-link nav-ul-li-a-menu">Services</a></li>
+                    <li class="nav-item nav-ul-li-menu"><a href="#profiles" class="nav-link nav-ul-li-a-menu">Profit</a>
+                    </li>
+                    <li class="nav-item nav-ul-li-menu"><a href="#contacts"
+                            class="nav-link nav-ul-li-a-menu">Contacts</a></li>
+                </ul>
+                <a href="#" class=""></a>
+                <div class="toggle-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+            <div class="dropdown-menu" onclick="myMenu_Header()">
+                <li class="nav-item nav-ul-li-menu"><a href="#home" class="nav-link nav-ul-li-a-menu">Home</a> </li>
+                <li class="nav-item nav-ul-li-menu"><a href="#about" class="nav-link nav-ul-li-a-menu">About us</a></li>
+                <li class="nav-item nav-ul-li-menu"><a href="#service" class=" nav-link nav-ul-li-a-menu">Services</a>
+                </li>
+                <li class="nav-item nav-ul-li-menu"><a href="#profiles" class="nav-link nav-ul-li-a-menu">Profit</a>
+                </li>
+                <li class="nav-item nav-ul-li-menu"><a href="#contacts" class="nav-link nav-ul-li-a-menu">Contacts</a>
+                </li>
+                <li> <a href="#" class=""></a></li>
+            </div>
+        </div>
+    </header>
+    <!-- MENU CIRCULAR -->
+    <div class="menu-circular" id="menu-circular">
+        <button onclick="myMenuCircular()" class="menu-btn-circular" id="menu-btn-circular">+</button>
+        <div id="myMenu" class="menu-items-circular">
+            <a href="#logos" title="Home"><i class="fa-regular fa-house"></i><!--H🏠--></a>
+            <a href="#about" title="About"><i class="fa-solid fa-user-group"></i><!--A🔍--></a>
+            <a href="#service" title="Service"><i class="fa-solid fa-gear"></i><!--S⚙️--></a>
+            <a href="#profiles" title="Profiles"><i class="fa-solid fa-file-signature"></i> <!--P📁--></a>
+            <a href="#contacts" title="Contacts"><i class="fa-solid fa-phone"></i><!--C📞--></a>
+        </div>
+    </div>
+    <!--MAIN-->
+    <main class="card">
+        <!--SECTION HOME-->
+        <section class="section-home" id="logos">
+            <div class="section-home-div">
+                <div class="logos">
+                    <img src="./img/logo_unique.svg" alt="" srcset="">
+                </div>
+                <article>
+                    <p>
+                        Need credit to grow your business? We offer customized financing
+                        soluctions with payment options that fit your needs.
+                    </p>
+                </article>
+                <a href="#service">Financing request <span> ></span></a>
+            </div>
+        </section>
+        <!--SECTION SERVICES-->
+        <section class="section-service" id="service">
+            <div class="services">
+                <h2>Our Service</h2>
+                <div class="card-service-button">
+                    <span><a href="#loans" class="button-service"><i class="fa fa-line-chart"></i>LOANS</a></span>
+                    <span><a href="#investments" class="button-service"><i
+                                class="fa fa-line-chart"></i>INVESTMENTS</a></span>
+                    <span><a href="#payments" class="button-service"><i class="fa-solid fa-credit-card"></i>
+                            PAYMENTS</a></span>
+                </div>
+                <!--LOANS-->
+                <div class="card-service-portada active" id="loans">
+                    <div>
+                        <img src="./img/image_loan_service.jpg" class="card-image" alt="" />
+                    </div>
+                    <div class="card-Service-info">
+                        <article id="loans">
+                            <h1 class="">Are your in need of a loan?</h1>
+                            <p class="card-Service-text">
+                                We are here to help. We offer tailored<br> financial soluction
+                                that align with your <br> specific business requi rements.
+                            </p>
+                            <p class="card-Service-text">
+                                With our flexibility, you have the option to <br> receive funds
+                                directly or redirect them to <br> your suppliers and trade
+                                parthers.
+                            </p>
+                            <p class="card-Service-text">
+                                Streamline your operations and accelerate <br> your growth with
+                                us.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+                <!--INVESTMENTS-->
+                <div class="card-service-portada" id="investments">
+                    <div>
+                        <img src="./img/image_investment_service.jpg" class="card-image" alt="" />
+                    </div>
+                    <div class="card-Service-info">
+                        <article>
+                            <h1>Main title goes here</h1>
+                            <p class="card-Service-text">Vorem ipsum dolor sit amet, consectutur adipiscing elit
+                            </p>
+                            <p class="card-Service-text"> Nunc vulputate libero et velit interdum, acaliquet
+                                odio mattis.</p>
+                            <p class="card-Service-text"> Class aptent taciti socisque ad litora torquent per
+                                conubia nostra, per
+                                inceptos himeneos.</p>
+                        </article>
+                    </div>
+                </div>
+                <!--PAYMENTS-->
+                <div class="card-service-portada" id="payments">
+                    <div>
+                        <img src="./img/image_payments_service.jpg" class="card-image" alt="" />
+                    </div>
+                    <div class="card-Service-info" id="investments">
+                        <article id="investments">
+                            <h1>Main title goes here</h1>
+                            <p class="card-Service-text">Vorem ipsum dolor sit amet, consectutur adipiscing elit
+                            </p>
+                            <p class="card-Service-text"> Nunc vulputate libero et velit interdum, acaliquet
+                                odio mattis.</p>
+                            <p class="card-Service-text"> Class aptent taciti socisque ad litora torquent per
+                                conubia nostra, per
+                                inceptos himeneos.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--Carousel-->
+        <section class="section-carousel">
+            <div class="carousel-container">
+                <!--Logo-->
+                <div class="carousel-logo">
+                    <img src="./img/logo_unique_xl.png" alt="Unique Finance">
+                </div>
+                <!-- Tarjeta del carousel -->
+                <div class="carousel-card">
+                    <button class="carousel-arrow left">&#8592;</button>
+                    <div class="carousel-content">
+                        <h2 id="carousel-title">TRUST AND SECURITY</h2>
+                        <p id="carousel-text">
+                            As a licensed company, Unique Finance offers a reliable and transparent service,
+                            which provides security to businesses when applying for a loan.
+                        </p>
+                    </div>
+                    <button class="carousel-arrow right">&#8594;</button>
+                    <div class="carousel-indicators" id="carousel-indicators"></div>
+                </div>
+            </div>
+        </section>
+        <!--Profiles-->
+        <section class="section-profiles" id="profiles">
+            <div class="card-profiles">
+                <h1>GET A CUSTOMIZED LOANS TODAY</h1>
+                <div class="card-profiles-text">
+                    <p>Flexibility, convenience, and confidence in every transaction are hallmanrks of Unique Finance.
+                    </p>
+                    <p>We provide customized loans and versatile payment options, always with the security you are
+                        looking for.</p>
+                    <p><a href="#" id="openModal">Financing request ></a></p>
+                </div>
+            </div>
+            <!-- Modal -->
+            <div id="myModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" id="closeModal">&times;</span>
+                    <h2>Financing request</h2>
+                    <form id="contact-form">
+                        <input type="text" name="your_name" placeholder="Your name *" id="your_name" required>
+                        <input type="email" name="your_email" placeholder="Your mail *" id="your_email" required>
+                        <input type="tel" name="phone_number" placeholder="Phone number *" id="phone_number" required>
+                        <input type="text" name="subject" placeholder="Subject" id="subject">
+                        <textarea name="message" placeholder="Message *" required></textarea>
+                        <button type="submit" class="submit-btn" id="btn-enviar">Contact now</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!--About us-->
+        <section id="about" class="section-about">
+            <div class="card-about">
+                <div class="logo-marca">
+                    <img src="./img/Logo.svg" alt="">
+                </div>
+                <div class="card-about-text">
+                    <h4>ABOUT US</h4>
+                    <article>
+                        <p>We are a U.S startup company dedicated to providing our customers with secure and transparent
+                            financial soluctions.
+                        </p>
+                        <p>Our expertise in developing financial services and our dedication to customer service
+                            enable us to provide customers with access to agile,
+                            customized loans that are tailored to their specific needs, thereby facilitating the
+                            sacalability of their projects or businesses.
+                        </p>
+                    </article>
+                </div>
+                <div class="card-about-img">
+                    <img src="./img/Conferencia.png" alt="" class="img-venta">
+                </div>
+                <!--card-linkedin-->
+                <div class="linkedin">
+                    <a href="https://www.linkedin.com/company/unique-finance" target="_blank" class="about-linkedin">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!--Contacts-->
+        <section id="contacts" class="section-contacts">
+            <div class="card-contact" style="margin: 0; margin-bottom: -500px;">
+                <h1 class="card-contact-title">CONTACTS US</h1>
+                <div class="card-contact-text">
+                    <p>Contact us today to learn more about how our loans can provide the financial boost your projects
+                        need to succeed.</p>
+                    <br>
+                    <p>Our goal is to serve you</p>
+                </div>
+                <div class="card-contacts-form">
+                    <p><i class="fa-solid fa-phone"></i> +1 54 856 743 8593</p>
+                    <hr>
+                    <p><i class="fa-regular fa-envelope"></i> contact@uniquefinance.io</p>
+                    <hr>
+                    <p><i class="fa-solid fa-location-dot"></i> 915 Broadway Ste 501, New York, NY 10010</p>
+                </div>
+                <div class="modal-overlay" id="modal-contact">
+                    <div class="modal-box" id="card-form ">
+                        <!--<button class="form-modal-close" id="closeFormBtnModal">&times;</button>-->
+                        <form action="" method="post">
+                            <div class="card-form">
+                                <h2 class="card-contact-title">Contact form</h2>
+                                <div class="form">
+                                    <label for="">Full name</label>
+                                    <input type="text" name="name" id="" class="form-control" placeholder="Full Name"
+                                        required>
+                                </div>
+                                <div class="form">
+                                    <label for="">Your email</label>
+                                    <input type="email" name="email" id="" class="form-control" placeholder="Your email"
+                                        required>
+                                </div>
+                                <div class="form">
+                                    <label for="">Phone number</label>
+                                    <input type="text" name="number" id="" class="form-control"
+                                        placeholder="Phone number" required>
+                                </div>
+                                <div class="form">
+                                    <label for="">Company name</label>
+                                    <input type="text" name="company" id="" class="form-control"
+                                        placeholder="Company name" required>
+                                </div>
+                                <div class="form">
+                                    <label for="">Job title</label>
+                                    <input type="text" name="title" id="" class="form-control" placeholder="Job title"
+                                        required>
+                                </div>
+                                <div class="form">
+                                    <label for="">Subject</label>
+                                    <input type="text" name="subject" id="" class="form-control" placeholder="Subject"
+                                        required>
+                                </div>
+                                <div class="form">
+                                    <label for="">Message</label>
+                                    <input name="message" id="" class="form-control fax-message" placeholder="Message"
+                                        required>
+                                </div>
+                                <div>
+                                    <button type="submit" class="moder-button">SEND</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <!--<button class="open-btn-contacts" id="open-btn-contacts">
+                Contact form
+            </button>-->
+        </section>
+        <!--footer o pies de pagina-->
+        <footer style="position: relative; min-height: 20vh;" class="unique-footer section-footer">
+            <section class="card-footer">
+                <div class="footer-container">
+                    <!--Columna del lado izquierdo del footer-->
+                    <div class="footer-left">
+                        <div class="footer-logo">
+                            <img src="./img/Logo_modificado.svg" alt="">
+                        </div>
+                        <p> Vorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit
+                            interdum, ac aliquet odio mattis. </p>
+                        <div class="contact-info">
+                            <i class="fa-solid fa-phone"></i> +1 599 685 5247
+                        </div>
+                        <div class="contact-info">
+                            <i class="fa-solid fa-envelope"></i> contact@uniquefinance.io
+                        </div>
+                    </div>
+                    <!--Columna con los datos de la compañia-->
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">Service</a></li>
+                            <li><a href="#">Get in touch</a></li>
+                        </ul>
+                    </div>
+                    <!--Columna legal-->
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Accessibility</a></li>
+                            <li><a href="#">Legal</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Parte inferior -->
+                <div class="footer-bottom">
+                    All right reserved 2024 | Developer by <span>Abacus</span>
+                </div>
+            </section>
+        </footer>
+    </main>
+    <!--código para el menú principal-->
+    <script>
+        const toggleBtn = document.querySelector(".toggle-btn");
+        const toggleBtnIcon = document.querySelector(".toggle-btn i");
+        const dropdownMenu = document.querySelector(".dropdown-menu");
+
+        toggleBtn.onclick = function () {
+            dropdownMenu.classList.toggle("open");
+            const isOpen = dropdownMenu.classList.contains("open");
+
+            toggleBtnIcon.classList = isOpen
+                ? "fa-solid fa-xmark"
+                : "fa-solid fa-bars";
+        };
+    </script>
+
+    <!--enlace de JavaScript para enviar el formulario a un correo-->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="./unique.js"></script>
+    <script src="./carousel.js"></script>
+</body>
+
+</html>

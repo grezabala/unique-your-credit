@@ -1,0 +1,503 @@
+/* ==========================================================================
+   OPTIMIZACIÓN RESPONSIVE COMPLETA
+   ========================================================================== */
+
+/*===================== Laptops y Pantallas Medianas (Hasta 1200px) =====================*/
+@media (max-width:1200px) {
+
+    .section-home,
+    .section-service,
+    .section-about,
+    .section-contacts,
+    .section-profiles {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .section-home h1 {
+        margin-right: 0;
+        text-align: center;
+
+    }
+
+    .section-home a {
+        margin-top: 50px;
+    }
+
+    .section-contacts {
+        gap: 30px;
+        /*padding: 60px 20px;*/
+    }
+
+    .card-about {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        padding: 40px;
+    }
+
+    .card-about-text {
+        margin: 0;
+        margin-top: 20px;
+        text-align: center;
+
+    }
+
+    .card-about-text h4,
+    .card-about-text article {
+        position: static;
+        margin-bottom: 20px;
+    }
+
+    .card-about-img {
+        position: static;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    .card-about-img img {
+        width: 100%;
+        max-width: 400px;
+        top: 0;
+    }
+
+    .about-linkedin {
+        position: static;
+        margin: 20px auto;
+    }
+
+    .card-linkedin {
+        position: static;
+        margin: 20px auto;
+    }
+
+    .card-contact {
+        font-size: 32px;
+    }
+
+    /*====== card-service-button ======*/
+    .card-service-button {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        padding: 40px;
+        gap: 15px;
+    }
+
+    
+}
+
+@media (max-width:1080px) {
+    .card-service-button a {
+        margin: 10px auto;
+        display: inline-block;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+}
+/* ===================== Tablets (Hasta 992px) =====================*/
+@media (max-width: 992px) {
+
+    .navbar .navbar-links,
+    .navbar .action-btn {
+        display: none;
+    }
+
+    .navbar .toggle-btn {
+        display: block;
+    }
+
+    .dropdown-menu {
+        display: block;
+    }
+    
+    /* Menu flotante */
+    #menu-circular {
+        bottom: 30px;
+        right: 15px;
+    }
+
+    #menu-circular button {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+    #myMenu a {
+        width: 46px;
+        height: 46px;
+        line-height: 46px;
+        font-size: 20px;
+    }
+
+    /*logos*/
+    .logos {
+        width: 80px;
+        margin-top: 30px;
+    }
+
+    .logos img {
+        width: 280px;
+    }
+
+    /* SECTION HOME */
+    .section-home {
+        max-width: 90%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section-home h1 {
+        margin-right: 0;
+        font-size: 1.8rem;
+    }
+
+    .section-home a {
+        margin-top: 40px;
+        font-size: 1.3rem;
+    }
+
+    /* SERVICES */
+    .card-service-portada {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .carousel-container img {
+        margin-left: 0;
+    }
+
+    .carousel-card {
+        margin-left: 0;
+    }
+
+    /*======= PROFILES ======= */
+    .section-profiles,
+    .card-profiles {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card-profiles h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+        margin-right: 20px;
+        margin: 0;
+
+    }
+
+    .card-profiles-text {
+        width: 100%;
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .card-about-text h4 {
+        font-size: 24px;
+        margin-top: 20px;
+        align-items: flex-start;
+    }
+
+    .card-about-text {
+        width: 100%;
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+
+    .logo-marca img {
+        margin: 0;
+        display: block;
+        margin-right: 30px;
+        float: right;
+
+    }
+
+    .card-about-img,
+    .img-venta {
+        gap: 20px;
+        display: flex;
+
+    }
+
+    /*========== CONTACTS US ======*/
+    .section-contacts {
+        flex-direction: column;
+        max-width: 100%;
+        /*display: flex;*/
+        align-items: center;
+        padding: 40px 20px;
+    }
+
+    .card-form.active {
+        display: block;
+    }
+
+    .open-btn-contacts {
+        display: block;
+        margin-bottom: 20px;
+        font-size: 16px;
+        margin-top: -120px;
+
+    }
+
+    .open-btn-contacts button {
+        position: relative;
+        margin: 0;
+        width: 100%;
+    }
+
+    .open-form-btn {
+        display: block;
+    }
+
+    .form-modal .card-form {
+        display: block;
+        position: static;
+        left: auto;
+        bottom: auto;
+        max-width: 100%;
+        box-shadow: none;
+    }
+
+    .card-contact h1 {
+        font-size: 24px;
+        margin-top: 15px;
+        margin-bottom: 10px;
+        align-items: flex-start;
+    }
+
+    .card-contact p {
+        width: 100%;
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+
+    .card-footer {
+        display: flex;
+        margin: 0;
+        margin-top: 100px;
+    }
+
+    .section-footer {
+        top: 580px;
+    }
+
+}
+
+@media (max-width:915px) {
+
+    /* ===== HOME ===== */
+    .section-home {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 30px;
+
+    }
+
+    .section-home-div {
+        font-size: 24px;
+        text-align: left;
+        max-width: 90%;
+        text-align: center;
+        margin-left: 35px;
+
+    }
+
+    .logos {
+        width: 90%;
+        margin: 0;
+        position: static;
+        text-align: center;
+
+    }
+
+    .logos img {
+        max-width: 80%;
+    }
+
+    /* ===== SERVICES ===== */
+    .section-service {
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .services {
+        position: relative;
+        margin: 0;
+        bottom: 80px;
+
+    }
+
+    .card-service-button {
+        width: 100%;
+        font-size: 18px;
+        margin: 10px 0;
+        text-align: center;
+        position: relative;
+        left: 3px;
+
+    }
+
+    .card-service-button a {
+        display: inline-block;
+        margin-top: 8px;
+
+    }
+
+    /*========= CARRUSEL ========= */
+    .section-carouse {
+        max-width: 100%;
+        flex-direction: column;
+        gap: 20;
+        display: flex;
+    }
+
+    .carousel-container {
+        margin: 0;
+    }
+
+
+    /* ===== PROFILES ===== */
+    .section-profiles {
+        flex-direction: column;
+        gap: 20px;
+
+    }
+
+    .card-profiles {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+
+    }
+
+    .card-profiles-text {
+        font-size: 18px;
+
+    }
+
+    /* ===== ABOUT ===== */
+    .section-about,
+    .card-about {
+        flex-direction: column;
+        gap: 20px;
+
+    }
+
+    .card-about-text h4 {
+        font-size: 24px;
+        margin-top: 15px;
+
+    }
+
+    .card-about-text article p {
+        width: 100%;
+        font-size: 17px;
+        text-align: left;
+
+    }
+
+    .card-about-img {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .card-about-img img {
+        width: 80%;
+        margin: 0;
+
+    }
+
+    /* ===== CONTACT ===== */
+    .section-contacts .card-contact {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .card-contact h1 {
+        font-size: 26px;
+    }
+
+    .card-contact-text p {
+        width: 100%;
+    }
+
+    .card-form {
+        width: 100%;
+        margin: 20px 0;
+        padding: 20px;
+        left: 0;
+        top: 75px;
+    }
+
+}
+
+/*===================== Móviles Grandes (Hasta 768px)  =====================*/
+@media (max-width: 768px) {
+     .modal {
+      width: 95%;
+      padding: 20px;
+    }
+
+    .menu {
+        height: 50rem;
+    }
+
+    .card-service-button a {
+        padding: 0.85rem 2rem;
+        width: 100%;
+    }
+
+    .modal-content {
+        width: 95%;
+        margin: 20% auto;
+    }
+
+    .modal-content h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-service-button a {
+        padding: 0.8rem 2rem;
+        font-size: 1.1rem;
+    }
+   
+}
+
+/* ===================== Móviles Pequeños (Hasta 480px) =====================*/ 
+@media (max-width: 480px) {
+    .section-home h1 {
+        font-size: 1.5rem;
+    }
+
+    .section-home span {
+        font-size: 1.2rem;
+    }
+
+    .card-profiles h1 {
+        font-size: 2rem;
+    }
+
+    .logos img {
+        margin: 0;
+        width: 100%;
+    }
+
+    #menu-circular {
+        right: 10px;
+        bottom: 20px;
+    }
+
+    #menu-circular button {
+        width: 45px;
+        height: 45px;
+    }
+}
